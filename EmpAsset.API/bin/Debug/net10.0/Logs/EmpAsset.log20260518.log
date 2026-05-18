@@ -1,0 +1,746 @@
+2026-05-18 10:45:15,742 [1] INFO  Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5022
+2026-05-18 10:45:15,756 [1] INFO  Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+2026-05-18 10:45:15,757 [1] INFO  Microsoft.Hosting.Lifetime - Hosting environment: Development
+2026-05-18 10:45:15,757 [1] INFO  Microsoft.Hosting.Lifetime - Content root path: /Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API
+2026-05-18 10:45:58,385 [16] INFO  EmpAsset.API.Controllers.AuthController - Login attempt for user: user2@test.com
+2026-05-18 10:45:58,743 [16] WARN  Microsoft.EntityFrameworkCore.Model.Validation - No store type was specified for the decimal property 'AssetValue' on entity type 'Asset'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-05-18 10:45:59,398 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (120ms) [Parameters=[@__model_Email_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__model_Email_0
+2026-05-18 10:45:59,623 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (21ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,636 [16] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:45:59,672 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+2026-05-18 10:45:59,691 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (9ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+ORDER BY [a].[Id]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-05-18 10:45:59,756 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,757 [9] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:45:59,759 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+2026-05-18 10:45:59,762 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+ORDER BY [a].[Id]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-05-18 10:45:59,789 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,792 [9] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:45:59,804 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (7ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:45:59,820 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (12ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:45:59,825 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,826 [17] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:45:59,828 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:45:59,835 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:45:59,901 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (11ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,901 [17] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:45:59,903 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:45:59,905 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:45:59,911 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,911 [9] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:45:59,913 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:45:59,914 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,915 [15] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:45:59,915 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:45:59,917 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:45:59,923 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:45:59,930 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,932 [16] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:45:59,933 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,933 [17] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:45:59,935 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:45:59,935 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:45:59,938 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:45:59,938 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:45:59,942 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,943 [17] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:45:59,944 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:45:59,944 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:45:59,946 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:45:59,951 [17] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 10:46:00,165 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (180ms) [Parameters=[@__userId_0='?' (DbType = Int32), @__status_1='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0 AND [b].[Status] = @__status_1
+2026-05-18 10:46:00,184 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:46:00,186 [17] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 10:46:00,190 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32), @__status_1='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0 AND [b].[Status] = @__status_1
+2026-05-18 10:49:07,558 [27] INFO  Microsoft.Hosting.Lifetime - Application is shutting down...
+2026-05-18 10:52:51,687 [1] INFO  EmpAsset.API - Application has started and log4net is working!
+2026-05-18 10:52:51,770 [1] INFO  Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5022
+2026-05-18 10:52:51,771 [1] INFO  Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+2026-05-18 10:52:51,771 [1] INFO  Microsoft.Hosting.Lifetime - Hosting environment: Development
+2026-05-18 10:52:51,771 [1] INFO  Microsoft.Hosting.Lifetime - Content root path: /Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API
+2026-05-18 10:53:42,651 [18] INFO  Microsoft.Hosting.Lifetime - Application is shutting down...
+2026-05-18 10:54:19,068 [1] INFO  EmpAsset.API - Application has started and log4net is working!
+2026-05-18 10:54:19,142 [1] INFO  Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5022
+2026-05-18 10:54:19,142 [1] INFO  Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+2026-05-18 10:54:19,142 [1] INFO  Microsoft.Hosting.Lifetime - Hosting environment: Development
+2026-05-18 10:54:19,142 [1] INFO  Microsoft.Hosting.Lifetime - Content root path: /Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API
+2026-05-18 10:57:44,449 [20] WARN  Microsoft.EntityFrameworkCore.Model.Validation - No store type was specified for the decimal property 'AssetValue' on entity type 'Asset'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-05-18 10:57:45,094 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (49ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,144 [24] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:45,224 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+2026-05-18 10:57:45,258 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (12ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+ORDER BY [a].[Id]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-05-18 10:57:45,412 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (7ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,414 [16] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:45,416 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+2026-05-18 10:57:45,420 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+ORDER BY [a].[Id]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-05-18 10:57:45,480 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,528 [16] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:45,543 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:57:45,559 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (11ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:57:45,598 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,599 [23] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,599 [24] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:45,599 [23] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:45,602 [23] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:57:45,602 [23] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:57:45,603 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:57:45,606 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:57:45,619 [23] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (11ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,621 [23] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:45,621 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,622 [20] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:45,624 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:57:45,627 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:57:45,630 [23] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:57:45,633 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:57:45,645 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,647 [20] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:45,648 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,648 [16] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:45,651 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:57:45,651 [23] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:57:45,655 [23] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:57:45,670 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (18ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:57:45,684 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (8ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,684 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,685 [16] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:45,689 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:57:45,692 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:57:45,697 [20] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 10:57:45,754 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (10ms) [Parameters=[@__userId_0='?' (DbType = Int32), @__status_1='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0 AND [b].[Status] = @__status_1
+2026-05-18 10:57:45,774 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:45,774 [20] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 10:57:45,778 [24] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32), @__status_1='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0 AND [b].[Status] = @__status_1
+2026-05-18 10:57:57,229 [22] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (14ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:57,238 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (22ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:57,239 [16] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:57,243 [19] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+2026-05-18 10:57:57,243 [22] INFO  EmpAsset.API.Controllers.CategoriesController - Getting all categories...
+2026-05-18 10:57:57,247 [20] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+ORDER BY [a].[Id]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-05-18 10:57:57,264 [21] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (9ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:57,265 [21] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:57,272 [19] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+2026-05-18 10:57:57,279 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+ORDER BY [a].[Id]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-05-18 10:57:57,303 [21] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (22ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name]
+FROM [Categories] AS [c]
+2026-05-18 10:57:57,315 [21] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:57,316 [22] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:57,316 [22] INFO  EmpAsset.API.Controllers.CategoriesController - Getting all categories...
+2026-05-18 10:57:57,320 [22] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name]
+FROM [Categories] AS [c]
+2026-05-18 10:57:57,359 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (12ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:57,360 [16] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:57:57,367 [19] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (7ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:57:57,377 [19] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (9ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:57:57,553 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (208ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status], [c].[Id], [c].[Name]
+FROM [Assets] AS [a]
+INNER JOIN [Categories] AS [c] ON [a].[CategoryId] = [c].[Id]
+WHERE [a].[CurrentOwnerId] = @__userId_0
+2026-05-18 10:57:57,574 [19] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:57:57,576 [22] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status], [c].[Id], [c].[Name]
+FROM [Assets] AS [a]
+INNER JOIN [Categories] AS [c] ON [a].[CategoryId] = [c].[Id]
+WHERE [a].[CurrentOwnerId] = @__userId_0
+2026-05-18 10:58:05,842 [19] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (17ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:58:05,846 [19] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:58:05,851 [19] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 10:58:05,864 [22] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 10:58:08,119 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:58:08,120 [16] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:58:08,194 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (61ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__status_1='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0 AND [a].[Status] = @__status_1
+2026-05-18 10:58:08,213 [22] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (13ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__status_1='?' (Size = 4000), @__p_2='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0 AND [a].[Status] = @__status_1
+ORDER BY [a].[Id]
+OFFSET @__p_2 ROWS FETCH NEXT @__p_3 ROWS ONLY
+2026-05-18 10:58:10,051 [19] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:58:10,053 [19] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 10:58:10,058 [19] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__status_1='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0 AND [a].[Status] = @__status_1
+2026-05-18 10:58:10,063 [19] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__status_1='?' (Size = 4000), @__p_2='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0 AND [a].[Status] = @__status_1
+ORDER BY [a].[Id]
+OFFSET @__p_2 ROWS FETCH NEXT @__p_3 ROWS ONLY
+2026-05-18 10:58:39,084 [30] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (18ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:58:39,093 [30] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 10:58:39,155 [30] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (47ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0
+2026-05-18 10:58:39,185 [30] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 10:58:39,185 [30] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 10:58:39,187 [30] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0
+2026-05-18 11:01:14,140 [48] INFO  Microsoft.Hosting.Lifetime - Application is shutting down...
+2026-05-18 11:01:20,735 [1] INFO  EmpAsset.API - Application has started and log4net is working!
+2026-05-18 11:01:20,812 [1] INFO  Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5022
+2026-05-18 11:01:20,812 [1] INFO  Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+2026-05-18 11:01:20,812 [1] INFO  Microsoft.Hosting.Lifetime - Hosting environment: Development
+2026-05-18 11:01:20,812 [1] INFO  Microsoft.Hosting.Lifetime - Content root path: /Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API
+2026-05-18 11:01:32,969 [8] WARN  Microsoft.EntityFrameworkCore.Model.Validation - No store type was specified for the decimal property 'AssetValue' on entity type 'Asset'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-05-18 11:01:33,433 [8] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (29ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:01:33,468 [8] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 11:01:33,517 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0
+2026-05-18 11:01:33,623 [14] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:01:33,625 [14] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 11:01:33,628 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0
+2026-05-18 11:01:56,984 [17] INFO  EmpAsset.API.Controllers.AuthController - Login attempt for user: user2@test.com
+2026-05-18 11:01:57,118 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (35ms) [Parameters=[@__model_Email_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__model_Email_0
+2026-05-18 11:01:57,182 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:01:57,185 [16] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 11:01:57,187 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0
+2026-05-18 11:01:57,196 [16] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:01:57,198 [16] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 11:01:57,204 [17] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0
+2026-05-18 11:02:52,278 [25] INFO  Microsoft.Hosting.Lifetime - Application is shutting down...
+2026-05-18 11:16:37,010 [1] INFO  EmpAsset.API - Application has started and log4net is working!
+2026-05-18 11:16:37,097 [1] INFO  Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5022
+2026-05-18 11:16:37,099 [1] INFO  Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+2026-05-18 11:16:37,100 [1] INFO  Microsoft.Hosting.Lifetime - Hosting environment: Development
+2026-05-18 11:16:37,100 [1] INFO  Microsoft.Hosting.Lifetime - Content root path: /Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API
+2026-05-18 11:17:03,026 [13] INFO  EmpAsset.API.Controllers.AuthController - Login attempt for user: user2@test.com
+2026-05-18 11:17:03,389 [13] WARN  Microsoft.EntityFrameworkCore.Model.Validation - No store type was specified for the decimal property 'AssetValue' on entity type 'Asset'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-05-18 11:17:03,888 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (39ms) [Parameters=[@__model_Email_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__model_Email_0
+2026-05-18 11:17:04,065 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (9ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:04,073 [9] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 11:17:04,129 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (12ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0
+2026-05-18 11:17:04,240 [14] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (11ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:04,243 [14] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 11:17:04,247 [14] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0
+2026-05-18 11:17:06,362 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (27ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,393 [15] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 11:17:06,448 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (9ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+2026-05-18 11:17:06,466 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (8ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+ORDER BY [a].[Id]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-05-18 11:17:06,488 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,490 [4] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 11:17:06,494 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+2026-05-18 11:17:06,496 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+ORDER BY [a].[Id]
+OFFSET @__p_0 ROWS FETCH NEXT @__p_1 ROWS ONLY
+2026-05-18 11:17:06,725 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (38ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,729 [15] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 11:17:06,785 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (15ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 11:17:06,803 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (9ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 11:17:06,812 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,813 [4] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 11:17:06,815 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,816 [9] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 11:17:06,818 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 11:17:06,820 [14] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 11:17:06,835 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (8ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,836 [9] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 11:17:06,839 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 11:17:06,845 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (5ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 11:17:06,853 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,853 [9] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 11:17:06,857 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 11:17:06,861 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 11:17:06,869 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,870 [15] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 11:17:06,896 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (19ms) [Parameters=[@__userId_0='?' (DbType = Int32), @__status_1='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0 AND [b].[Status] = @__status_1
+2026-05-18 11:17:06,918 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 11:17:06,922 [9] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 11:17:06,933 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,934 [4] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 11:17:06,937 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 11:17:06,939 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 11:17:06,945 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,945 [15] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 11:17:06,947 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 11:17:06,948 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (1ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 11:17:06,952 [4] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,953 [4] INFO  EmpAsset.API.Controllers.AssetsController - Getting all assets...
+2026-05-18 11:17:06,956 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT COUNT(*)
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+2026-05-18 11:17:06,976 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (20ms) [Parameters=[@__categoryId_Value_0='?' (DbType = Int32), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [Assets] AS [a]
+WHERE [a].[CategoryId] = @__categoryId_Value_0
+ORDER BY [a].[Id]
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-05-18 11:17:06,989 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Address], [u].[ContactNumber], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[Gender], [u].[IsActive], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @__userId_0
+2026-05-18 11:17:06,989 [15] INFO  EmpAsset.API.Controllers.RequestsController - Retrieving borrow requests for current user
+2026-05-18 11:17:06,993 [15] INFO  Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32), @__status_1='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[ApprovalDate], [b].[AssetId], [b].[EmployeeId], [b].[ManagerComments], [b].[RequestDate], [b].[ReturnDate], [b].[Status], [a].[Id], [a].[AssetName], [a].[AssetNo], [a].[AssetValue], [a].[CategoryId], [a].[CurrentOwnerId], [a].[ExpiryDate], [a].[ImageUrl], [a].[ManufacturingDate], [a].[Model], [a].[Status]
+FROM [BorrowingRequests] AS [b]
+INNER JOIN [Assets] AS [a] ON [b].[AssetId] = [a].[Id]
+WHERE [b].[EmployeeId] = @__userId_0 AND [b].[Status] = @__status_1
+2026-05-18 11:18:04,941 [20] INFO  Microsoft.Hosting.Lifetime - Application is shutting down...

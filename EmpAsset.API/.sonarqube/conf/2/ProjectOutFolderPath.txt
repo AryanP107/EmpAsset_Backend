@@ -1,0 +1,1 @@
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/2

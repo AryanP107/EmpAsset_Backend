@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  # 1. SQL Server Container
+  sqlserver_db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver_db
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=Udit@2001 # Change this to your actual password
+      - MSSQL_PID=Developer
+    ports:
+      - "1433:1433" # Access via localhost:1433 from Rider/Azure Data Studio
+    volumes:
+      - sqlvolume:/var/opt/mssql # Saves your database data if container drops
+
+  # 2. Your .NET Backend API Container
+  empasset_backend_app:
+    build:
+      context: . # Points to the folder containing your Dockerfile
+      dockerfile: Dockerfile
+    container_name: empasset_backend_app
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      # Notice the Server=sqlserver_db instead of localhost!
+      - ConnectionStrings__DefaultConnection=Server=sqlserver_db;Database=EmpAssetDb;User Id=sa;Password=Udit@2001;TrustServerCertificate=True;
+    depends_on:
+      - sqlserver_db
+
+volumes:
+  sqlvolume:

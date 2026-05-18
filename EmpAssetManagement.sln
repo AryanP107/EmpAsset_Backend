@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmpAsset.Core", "EmpAsset.Core\EmpAsset.Core.csproj", "{E5F1EEE4-65CF-4FC1-BC48-2050D120D9BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmpAsset.Infrastructure", "EmpAsset.Infrastructure\EmpAsset.Infrastructure.csproj", "{36FBBE09-B431-425E-B819-1DD5C5C09E8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmpAsset.API", "EmpAsset.API\EmpAsset.API.csproj", "{5B48252A-2699-4A42-BF16-FF5763E08E32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmpAsset.Tests", "EmpAsset.Tests\EmpAsset.Tests.csproj", "{D4C680F0-BCBB-4A63-B278-99AFF7BE119D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E5F1EEE4-65CF-4FC1-BC48-2050D120D9BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5F1EEE4-65CF-4FC1-BC48-2050D120D9BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5F1EEE4-65CF-4FC1-BC48-2050D120D9BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5F1EEE4-65CF-4FC1-BC48-2050D120D9BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36FBBE09-B431-425E-B819-1DD5C5C09E8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36FBBE09-B431-425E-B819-1DD5C5C09E8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36FBBE09-B431-425E-B819-1DD5C5C09E8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36FBBE09-B431-425E-B819-1DD5C5C09E8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B48252A-2699-4A42-BF16-FF5763E08E32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B48252A-2699-4A42-BF16-FF5763E08E32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B48252A-2699-4A42-BF16-FF5763E08E32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B48252A-2699-4A42-BF16-FF5763E08E32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4C680F0-BCBB-4A63-B278-99AFF7BE119D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4C680F0-BCBB-4A63-B278-99AFF7BE119D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4C680F0-BCBB-4A63-B278-99AFF7BE119D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4C680F0-BCBB-4A63-B278-99AFF7BE119D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

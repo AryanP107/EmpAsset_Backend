@@ -1,0 +1,12 @@
+2026-05-18 11:18:17,740 [1] INFO  EmpAsset.API - Application has started and log4net is working!
+2026-05-18 11:18:17,836 [1] INFO  Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5022
+2026-05-18 11:18:17,836 [1] INFO  Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+2026-05-18 11:18:17,836 [1] INFO  Microsoft.Hosting.Lifetime - Hosting environment: Development
+2026-05-18 11:18:17,836 [1] INFO  Microsoft.Hosting.Lifetime - Content root path: /Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API
+2026-05-18 11:21:10,561 [26] INFO  Microsoft.Hosting.Lifetime - Application is shutting down...
+2026-05-18 11:21:16,334 [1] INFO  EmpAsset.API - Application has started and log4net is working!
+2026-05-18 11:21:16,443 [1] INFO  Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5022
+2026-05-18 11:21:16,443 [1] INFO  Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down.
+2026-05-18 11:21:16,443 [1] INFO  Microsoft.Hosting.Lifetime - Hosting environment: Development
+2026-05-18 11:21:16,443 [1] INFO  Microsoft.Hosting.Lifetime - Content root path: /Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API
+2026-05-18 11:22:46,810 [21] INFO  Microsoft.Hosting.Lifetime - Application is shutting down...

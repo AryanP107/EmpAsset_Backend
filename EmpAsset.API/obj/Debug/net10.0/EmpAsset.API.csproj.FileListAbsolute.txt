@@ -1,0 +1,327 @@
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.csproj.AssemblyReference.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.AssemblyInfoInputs.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.AssemblyInfo.cs
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.csproj.CoreCompileInputs.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/appsettings.Development.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/appsettings.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.staticwebassets.endpoints.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.deps.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.runtimeconfig.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.pdb
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/AutoMapper.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Azure.Core.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Azure.Identity.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Humanizer.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Build.Locator.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Data.SqlClient.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Extensions.DependencyModel.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Identity.Client.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.Logging.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.Tokens.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.OpenApi.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.SqlServer.Server.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Win32.SystemEvents.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Mono.TextTemplating.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.ClientModel.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.CodeDom.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Composition.AttributedModel.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Composition.Convention.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Composition.Hosting.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Composition.Runtime.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Composition.TypedParts.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Configuration.ConfigurationManager.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Drawing.Common.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Memory.Data.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Runtime.Caching.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Security.Cryptography.ProtectedData.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Security.Permissions.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Windows.Extensions.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.Core.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.Infrastructure.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.Core.pdb
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.Infrastructure.pdb
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/scopedcss/bundle/EmpAsset.API.styles.css
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/staticwebassets.build.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/staticwebassets.development.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/swae.build.ex.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.248A40A9.Up2Date
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/refint/EmpAsset.API.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.pdb
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.genruntimeconfig.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/ref/EmpAsset.API.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/appsettings.Development.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/appsettings.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.staticwebassets.endpoints.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.deps.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.runtimeconfig.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.pdb
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/AutoMapper.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Azure.Core.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Azure.Identity.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Humanizer.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Build.Locator.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Data.SqlClient.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Extensions.DependencyModel.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Identity.Client.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.Logging.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.IdentityModel.Tokens.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.OpenApi.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.SqlServer.Server.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Win32.SystemEvents.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Mono.TextTemplating.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.ClientModel.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.CodeDom.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Composition.AttributedModel.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Composition.Convention.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Composition.Hosting.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Composition.Runtime.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Composition.TypedParts.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Configuration.ConfigurationManager.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Drawing.Common.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Memory.Data.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Runtime.Caching.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Security.Cryptography.ProtectedData.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Security.Permissions.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/System.Windows.Extensions.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.Core.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.Infrastructure.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.Core.pdb
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.Infrastructure.pdb
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.csproj.AssemblyReference.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.AssemblyInfoInputs.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.AssemblyInfo.cs
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.csproj.CoreCompileInputs.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/scopedcss/bundle/EmpAsset.API.styles.css
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/staticwebassets.build.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/staticwebassets.development.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/swae.build.ex.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.248A40A9.Up2Date
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/refint/EmpAsset.API.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.pdb
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.genruntimeconfig.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/ref/EmpAsset.API.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/log4net.config
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/log4net.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/Microsoft.Extensions.Logging.Log4Net.AspNetCore.dll

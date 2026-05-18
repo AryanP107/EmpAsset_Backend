@@ -1,0 +1,30 @@
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Infrastructure.deps.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Infrastructure.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Infrastructure.pdb
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Core.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Core.pdb
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.csproj.AssemblyReference.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.AssemblyInfoInputs.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.AssemblyInfo.cs
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.A9B48180.Up2Date
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/refint/EmpAsset.Infrastructure.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.pdb
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/ref/EmpAsset.Infrastructure.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Infrastructure.deps.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Infrastructure.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Infrastructure.pdb
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Core.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Core.pdb
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.csproj.AssemblyReference.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.AssemblyInfoInputs.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.AssemblyInfo.cs
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.A9B48180.Up2Date
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/refint/EmpAsset.Infrastructure.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/EmpAsset.Infrastructure.pdb
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/Debug/net10.0/ref/EmpAsset.Infrastructure.dll

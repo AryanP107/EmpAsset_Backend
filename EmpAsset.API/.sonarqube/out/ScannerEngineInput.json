@@ -1,0 +1,176 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.2.1"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1779078372000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "EmpAssetManagement"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Tests/obj/EmpAsset.Tests.csproj.nuget.dgspec.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Tests/obj/project.packagespec.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Tests/obj/project.assets.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Tests/bin/Debug/net10.0/EmpAsset.Tests.deps.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Tests/bin/Debug/net10.0/EmpAsset.API.staticwebassets.endpoints.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Tests/bin/Debug/net10.0/EmpAsset.API.deps.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Tests/bin/Debug/net10.0/EmpAsset.API.runtimeconfig.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Tests/bin/Debug/net10.0/appsettings.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Tests/bin/Debug/net10.0/appsettings.Development.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Tests/bin/Debug/net10.0/EmpAsset.Tests.runtimeconfig.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/Dockerfile,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/docker-compose.yml"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF,344721EE-7F54-46FD-87D0-905A0C06C15B,251DA798-8613-4B45-AFAD-1EA992A519C7"
+    },
+    {
+      "key": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF.sonar.projectKey",
+      "value": "EmpAssetManagement:DEF397AB-075C-49CA-B5CB-6B645AAEBCDF"
+    },
+    {
+      "key": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF.sonar.projectName",
+      "value": "EmpAsset.Core"
+    },
+    {
+      "key": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF.sonar.projectBaseDir",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core"
+    },
+    {
+      "key": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF.sonar.working.directory",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/.sonar/mod0"
+    },
+    {
+      "key": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF.sonar.sources",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/Class1.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/DTOs/AssetDto.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/DTOs/AuditUpdateDto.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/DTOs/BorrowRequestDto.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/DTOs/CategoryDto.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/DTOs/LoginRequest.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/DTOs/RegisterRequest.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/DTOs/ServiceRequestDto.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/DTOs/UserDto.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/Models/Asset.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/Models/AuditRecord.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/Models/BorrowingRequest.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/Models/Category.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/Models/ServiceRequest.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/Models/User.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/EmpAsset.Core.csproj.nuget.dgspec.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/project.packagespec.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/project.assets.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/bin/Debug/net10.0/EmpAsset.Core.deps.json"
+    },
+    {
+      "key": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF.sonar.cs.analyzer.projectOutPaths",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/0"
+    },
+    {
+      "key": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF.sonar.cs.roslyn.reportFilePaths",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/0/Issues.json"
+    },
+    {
+      "key": "DEF397AB-075C-49CA-B5CB-6B645AAEBCDF.sonar.cs.scanner.telemetry",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/0/Telemetry.json"
+    },
+    {
+      "key": "344721EE-7F54-46FD-87D0-905A0C06C15B.sonar.projectKey",
+      "value": "EmpAssetManagement:344721EE-7F54-46FD-87D0-905A0C06C15B"
+    },
+    {
+      "key": "344721EE-7F54-46FD-87D0-905A0C06C15B.sonar.projectName",
+      "value": "EmpAsset.Infrastructure"
+    },
+    {
+      "key": "344721EE-7F54-46FD-87D0-905A0C06C15B.sonar.projectBaseDir",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure"
+    },
+    {
+      "key": "344721EE-7F54-46FD-87D0-905A0C06C15B.sonar.working.directory",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/.sonar/mod1"
+    },
+    {
+      "key": "344721EE-7F54-46FD-87D0-905A0C06C15B.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "344721EE-7F54-46FD-87D0-905A0C06C15B.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "344721EE-7F54-46FD-87D0-905A0C06C15B.sonar.sources",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/EmpAsset.Infrastructure.csproj.nuget.dgspec.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/project.packagespec.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/obj/project.assets.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/bin/Debug/net10.0/EmpAsset.Infrastructure.deps.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/Class1.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/Data/ApplicationDbContext.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/Migrations/20260423084956_InitialCreate.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/Migrations/20260423084956_InitialCreate.Designer.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Infrastructure/Migrations/ApplicationDbContextModelSnapshot.cs"
+    },
+    {
+      "key": "344721EE-7F54-46FD-87D0-905A0C06C15B.sonar.cs.analyzer.projectOutPaths",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/1"
+    },
+    {
+      "key": "344721EE-7F54-46FD-87D0-905A0C06C15B.sonar.cs.roslyn.reportFilePaths",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/1/Issues.json"
+    },
+    {
+      "key": "344721EE-7F54-46FD-87D0-905A0C06C15B.sonar.cs.scanner.telemetry",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/1/Telemetry.json"
+    },
+    {
+      "key": "251DA798-8613-4B45-AFAD-1EA992A519C7.sonar.projectKey",
+      "value": "EmpAssetManagement:251DA798-8613-4B45-AFAD-1EA992A519C7"
+    },
+    {
+      "key": "251DA798-8613-4B45-AFAD-1EA992A519C7.sonar.projectName",
+      "value": "EmpAsset.API"
+    },
+    {
+      "key": "251DA798-8613-4B45-AFAD-1EA992A519C7.sonar.projectBaseDir",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API"
+    },
+    {
+      "key": "251DA798-8613-4B45-AFAD-1EA992A519C7.sonar.working.directory",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/.sonar/mod2"
+    },
+    {
+      "key": "251DA798-8613-4B45-AFAD-1EA992A519C7.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "251DA798-8613-4B45-AFAD-1EA992A519C7.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "251DA798-8613-4B45-AFAD-1EA992A519C7.sonar.sources",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/appsettings.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/appsettings.Development.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/EmpAsset.API.csproj.nuget.dgspec.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/project.packagespec.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/project.assets.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/Properties/launchSettings.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/staticwebassets.build.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/staticwebassets.build.endpoints.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rjsmrazor.dswa.cache.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/rpswa.dswa.cache.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.staticwebassets.endpoints.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.deps.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/EmpAsset.API.runtimeconfig.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/appsettings.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/appsettings.Development.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/BuildHost-net472/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/BuildHost-netcore/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/bin/Debug/net10.0/BuildHost-netcore/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/Controllers/AssetsController.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/Controllers/AuditController.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/Controllers/AuthController.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/Controllers/CategoriesController.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/Controllers/RequestsController.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/Middlewares/AuthMiddleware.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/Middlewares/ExceptionMiddleware.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/Program.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.GlobalUsings.g.cs,\"/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs\",/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.AssemblyInfo.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/obj/Debug/net10.0/EmpAsset.API.MvcApplicationPartsAssemblyInfo.cs,/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/EmpAsset.API.http"
+    },
+    {
+      "key": "251DA798-8613-4B45-AFAD-1EA992A519C7.sonar.cs.analyzer.projectOutPaths",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/2"
+    },
+    {
+      "key": "251DA798-8613-4B45-AFAD-1EA992A519C7.sonar.cs.roslyn.reportFilePaths",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/2/Issues.json"
+    },
+    {
+      "key": "251DA798-8613-4B45-AFAD-1EA992A519C7.sonar.cs.scanner.telemetry",
+      "value": "/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.API/.sonarqube/out/2/Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+projectKey=EmpAssetManagement
+serverUrl=http://localhost:9000
+serverVersion=26.5.0.122743
+dashboardUrl=http://localhost:9000/dashboard?id=EmpAssetManagement
+ceTaskId=00229a75-9fdd-4ab8-a6ce-77d67eaccedb
+ceTaskUrl=http://localhost:9000/api/ce/task?id=00229a75-9fdd-4ab8-a6ce-77d67eaccedb

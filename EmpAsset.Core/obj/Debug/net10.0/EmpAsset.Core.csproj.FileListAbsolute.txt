@@ -1,0 +1,22 @@
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/bin/Debug/net10.0/EmpAsset.Core.deps.json
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/bin/Debug/net10.0/EmpAsset.Core.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/bin/Debug/net10.0/EmpAsset.Core.pdb
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.AssemblyInfoInputs.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.AssemblyInfo.cs
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.csproj.CoreCompileInputs.cache
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/refint/EmpAsset.Core.dll
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.pdb
+/Users/aryanpanchal/Wiz/Final_Backend/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/ref/EmpAsset.Core.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/bin/Debug/net10.0/EmpAsset.Core.deps.json
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/bin/Debug/net10.0/EmpAsset.Core.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/bin/Debug/net10.0/EmpAsset.Core.pdb
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.AssemblyInfoInputs.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.AssemblyInfo.cs
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.csproj.CoreCompileInputs.cache
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/refint/EmpAsset.Core.dll
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/EmpAsset.Core.pdb
+/Users/aryanpanchal/Studies/Internship Final Project/Backend and DB without messages/EmpAssetManagement/EmpAsset.Core/obj/Debug/net10.0/ref/EmpAsset.Core.dll
