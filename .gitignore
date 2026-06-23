@@ -1,0 +1,68 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
+
+# Test Results
+TestResults/
+*.trx
+
+# Publish output
+publish/
+wwwroot/dist/
+
+# Entity Framework
+*.mdf
+*.ldf
+
+# Environment and secrets
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Azure
+PublishProfiles/
+*.publishsettings
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Resharper
+_ReSharper*/
+*.ReSharper
+
+# Dotnet watch
+.dotnet/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Temporary files
+tmp/
+temp/
+
+# Generated files
+Generated/
