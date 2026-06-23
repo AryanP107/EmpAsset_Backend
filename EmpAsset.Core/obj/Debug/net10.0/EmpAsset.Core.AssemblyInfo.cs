@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EmpAsset.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+77a7dd4f385acb3ba4b067324bd7876894d68663")]
 [assembly: System.Reflection.AssemblyProductAttribute("EmpAsset.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EmpAsset.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
